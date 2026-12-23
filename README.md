@@ -4,6 +4,8 @@ A state-vector quantum circuit simulator written from scratch on PyTorch CUDA te
 
 ![Python](https://img.shields.io/badge/python-3.12-blue) ![Tests](https://img.shields.io/badge/tests-121%20passing-brightgreen) ![License](https://img.shields.io/badge/license-TBD-lightgrey)
 
+![A Bell pair and a 24-qubit GHZ state](docs/demo.gif)
+
 ## Features
 
 - Own gate kernels: single-qubit, controlled, two-qubit, diagonal and swap. No cuQuantum
@@ -16,8 +18,13 @@ A state-vector quantum circuit simulator written from scratch on PyTorch CUDA te
 
 ## Architecture
 
-```
-Circuit (list of gates) -> index-stride kernels on a flat state tensor -> probabilities, samples, expectations
+```mermaid
+flowchart LR
+    A[Circuit<br/>list of gates] --> B[Index-stride kernels<br/>on a flat state tensor]
+    B --> C[Probabilities]
+    B --> D[Samples]
+    B --> E[Expectations]
+    Q[Qiskit circuit] <--> A
 ```
 
 Qubit 0 is the least significant bit, as in Qiskit.
@@ -56,6 +63,8 @@ The simulator budgets twice the state size. On a 12 GB card it has run 29 qubits
 ## Benchmarks
 
 RTX 3060 12 GB under WSL2, qiskit-aer 0.18.4. Median seconds of 5 runs; for Aer the faster of fusion on and off. Full tables and plots: [`reports/benchmarks.md`](reports/benchmarks.md).
+
+![Run time of qsim against Qiskit Aer](docs/speed.png)
 
 | Circuit | Qubits, precision | qsim | Aer CPU | Aer GPU |
 |---|---|---|---|---|
