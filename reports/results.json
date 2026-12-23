@@ -1,0 +1,1901 @@
+{
+  "environment": {
+    "torch": "2.14.1+cu126",
+    "qiskit": "2.6.3",
+    "qiskit_aer": "0.18.4",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "cpu_count": 16,
+    "aer_devices": [
+      "CPU",
+      "GPU"
+    ]
+  },
+  "repeats": 5,
+  "limit_s": 20.0,
+  "rows": [
+    {
+      "circuit": "ghz",
+      "n": 16,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.0018246000000008422
+    },
+    {
+      "circuit": "ghz",
+      "n": 16,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.0016745270000004808
+    },
+    {
+      "circuit": "ghz",
+      "n": 16,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.002505571000000373
+    },
+    {
+      "circuit": "ghz",
+      "n": 16,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.0027439500000010497
+    },
+    {
+      "circuit": "ghz",
+      "n": 16,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.0025081989999993226
+    },
+    {
+      "circuit": "ghz",
+      "n": 16,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.0014777600000002167
+    },
+    {
+      "circuit": "ghz",
+      "n": 16,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.0028530609999997125
+    },
+    {
+      "circuit": "ghz",
+      "n": 16,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.0017097609999989771
+    },
+    {
+      "circuit": "ghz",
+      "n": 16,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.00228248200000003
+    },
+    {
+      "circuit": "ghz",
+      "n": 16,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.0020909490000011743
+    },
+    {
+      "circuit": "ghz",
+      "n": 20,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.0029272270000006984
+    },
+    {
+      "circuit": "ghz",
+      "n": 20,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.004596262999999823
+    },
+    {
+      "circuit": "ghz",
+      "n": 20,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.03570179500000137
+    },
+    {
+      "circuit": "ghz",
+      "n": 20,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.008758506999999582
+    },
+    {
+      "circuit": "ghz",
+      "n": 20,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.025115302999999756
+    },
+    {
+      "circuit": "ghz",
+      "n": 20,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.011564275999999651
+    },
+    {
+      "circuit": "ghz",
+      "n": 20,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.016568054000000387
+    },
+    {
+      "circuit": "ghz",
+      "n": 20,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.0033895500000014067
+    },
+    {
+      "circuit": "ghz",
+      "n": 20,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.009774806999999441
+    },
+    {
+      "circuit": "ghz",
+      "n": 20,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.004433096999999719
+    },
+    {
+      "circuit": "ghz",
+      "n": 22,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.009941629000000063
+    },
+    {
+      "circuit": "ghz",
+      "n": 22,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.017634913000000196
+    },
+    {
+      "circuit": "ghz",
+      "n": 22,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.10994049500000003
+    },
+    {
+      "circuit": "ghz",
+      "n": 22,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.02813310599999852
+    },
+    {
+      "circuit": "ghz",
+      "n": 22,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.11643106700000061
+    },
+    {
+      "circuit": "ghz",
+      "n": 22,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.08571299599999982
+    },
+    {
+      "circuit": "ghz",
+      "n": 22,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.05708844000000113
+    },
+    {
+      "circuit": "ghz",
+      "n": 22,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.0073173460000006685
+    },
+    {
+      "circuit": "ghz",
+      "n": 22,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.03024354500000115
+    },
+    {
+      "circuit": "ghz",
+      "n": 22,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.010536952999999016
+    },
+    {
+      "circuit": "ghz",
+      "n": 24,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.03969763599999965
+    },
+    {
+      "circuit": "ghz",
+      "n": 24,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.07446843700000016
+    },
+    {
+      "circuit": "ghz",
+      "n": 24,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.34154406700000095
+    },
+    {
+      "circuit": "ghz",
+      "n": 24,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.16169971400000094
+    },
+    {
+      "circuit": "ghz",
+      "n": 24,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.3237113369999989
+    },
+    {
+      "circuit": "ghz",
+      "n": 24,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.23679749900000147
+    },
+    {
+      "circuit": "ghz",
+      "n": 24,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.23817560199999832
+    },
+    {
+      "circuit": "ghz",
+      "n": 24,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.021890190000000587
+    },
+    {
+      "circuit": "ghz",
+      "n": 24,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.12181324799999871
+    },
+    {
+      "circuit": "ghz",
+      "n": 24,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.03633950299999711
+    },
+    {
+      "circuit": "ghz",
+      "n": 26,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.16582601300000022
+    },
+    {
+      "circuit": "ghz",
+      "n": 26,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.3069117189999986
+    },
+    {
+      "circuit": "ghz",
+      "n": 26,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 1.268044205999999
+    },
+    {
+      "circuit": "ghz",
+      "n": 26,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.5052990430000008
+    },
+    {
+      "circuit": "ghz",
+      "n": 26,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 1.3270338690000045
+    },
+    {
+      "circuit": "ghz",
+      "n": 26,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.8152086130000029
+    },
+    {
+      "circuit": "ghz",
+      "n": 26,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 1.0210994069999941
+    },
+    {
+      "circuit": "ghz",
+      "n": 26,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.08391659600000168
+    },
+    {
+      "circuit": "ghz",
+      "n": 26,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.5159075569999985
+    },
+    {
+      "circuit": "ghz",
+      "n": 26,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.14126314199999968
+    },
+    {
+      "circuit": "ghz",
+      "n": 27,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.3403718249999983
+    },
+    {
+      "circuit": "ghz",
+      "n": 27,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.6312756930000063
+    },
+    {
+      "circuit": "ghz",
+      "n": 27,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 2.8097912619999903
+    },
+    {
+      "circuit": "ghz",
+      "n": 27,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 1.027593997000011
+    },
+    {
+      "circuit": "ghz",
+      "n": 27,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 3.0813154230000066
+    },
+    {
+      "circuit": "ghz",
+      "n": 27,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 1.8122571549999975
+    },
+    {
+      "circuit": "ghz",
+      "n": 27,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 2.179683213000004
+    },
+    {
+      "circuit": "ghz",
+      "n": 27,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.16936373800001547
+    },
+    {
+      "circuit": "ghz",
+      "n": 27,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 1.070358801999987
+    },
+    {
+      "circuit": "ghz",
+      "n": 27,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.28421306999999274
+    },
+    {
+      "circuit": "ghz",
+      "n": 28,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.6984470339999973
+    },
+    {
+      "circuit": "ghz",
+      "n": 28,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 1.299458517000005
+    },
+    {
+      "circuit": "ghz",
+      "n": 28,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 5.732197990000003
+    },
+    {
+      "circuit": "ghz",
+      "n": 28,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 2.062457854999991
+    },
+    {
+      "circuit": "ghz",
+      "n": 28,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 5.85756012500002
+    },
+    {
+      "circuit": "ghz",
+      "n": 28,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 3.600892215999977
+    },
+    {
+      "circuit": "ghz",
+      "n": 28,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 4.430994217999967
+    },
+    {
+      "circuit": "ghz",
+      "n": 28,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.3400572659999739
+    },
+    {
+      "circuit": "ghz",
+      "n": 28,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 2.1898011540000084
+    },
+    {
+      "circuit": "ghz",
+      "n": 28,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.5787645890000022
+    },
+    {
+      "circuit": "ghz",
+      "n": 29,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 1.4319177770000238
+    },
+    {
+      "circuit": "ghz",
+      "n": 29,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": null,
+      "error": "29 qubits need 16.0 GiB, 11.0 GiB free"
+    },
+    {
+      "circuit": "ghz",
+      "n": 29,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 11.394204353999953
+    },
+    {
+      "circuit": "ghz",
+      "n": 29,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 4.905346263999945
+    },
+    {
+      "circuit": "ghz",
+      "n": 29,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 12.135200918999999
+    },
+    {
+      "circuit": "ghz",
+      "n": 29,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 6.55915703200003
+    },
+    {
+      "circuit": "ghz",
+      "n": 29,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 9.348831935000021
+    },
+    {
+      "circuit": "ghz",
+      "n": 29,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.6893585100000337
+    },
+    {
+      "circuit": "ghz",
+      "n": 29,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 4.534784248000051
+    },
+    {
+      "circuit": "ghz",
+      "n": 29,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 1.176305563000028
+    },
+    {
+      "circuit": "qft",
+      "n": 16,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.006839883999987251
+    },
+    {
+      "circuit": "qft",
+      "n": 16,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.00947041800009174
+    },
+    {
+      "circuit": "qft",
+      "n": 16,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.3889323930000046
+    },
+    {
+      "circuit": "qft",
+      "n": 16,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.08735428800002865
+    },
+    {
+      "circuit": "qft",
+      "n": 16,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.3561961899999915
+    },
+    {
+      "circuit": "qft",
+      "n": 16,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.5020660940000425
+    },
+    {
+      "circuit": "qft",
+      "n": 16,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.03057862200000727
+    },
+    {
+      "circuit": "qft",
+      "n": 16,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.0329599839999446
+    },
+    {
+      "circuit": "qft",
+      "n": 16,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.012902319999966494
+    },
+    {
+      "circuit": "qft",
+      "n": 16,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.01230402300006972
+    },
+    {
+      "circuit": "qft",
+      "n": 20,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.011164177000068776
+    },
+    {
+      "circuit": "qft",
+      "n": 20,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.01453909899998962
+    },
+    {
+      "circuit": "qft",
+      "n": 20,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.4599259809999694
+    },
+    {
+      "circuit": "qft",
+      "n": 20,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.8933978029999707
+    },
+    {
+      "circuit": "qft",
+      "n": 20,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.48919499200007976
+    },
+    {
+      "circuit": "qft",
+      "n": 20,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.9165387589999909
+    },
+    {
+      "circuit": "qft",
+      "n": 20,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.030599931999972796
+    },
+    {
+      "circuit": "qft",
+      "n": 20,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.024491195999985393
+    },
+    {
+      "circuit": "qft",
+      "n": 20,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.021058706999951937
+    },
+    {
+      "circuit": "qft",
+      "n": 20,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.01944700699993973
+    },
+    {
+      "circuit": "qft",
+      "n": 22,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.03209861699997418
+    },
+    {
+      "circuit": "qft",
+      "n": 22,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.059561905999999
+    },
+    {
+      "circuit": "qft",
+      "n": 22,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.729237413000078
+    },
+    {
+      "circuit": "qft",
+      "n": 22,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 1.2404077119999783
+    },
+    {
+      "circuit": "qft",
+      "n": 22,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.8066182899999603
+    },
+    {
+      "circuit": "qft",
+      "n": 22,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 1.4211350890000176
+    },
+    {
+      "circuit": "qft",
+      "n": 22,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.09330775700004779
+    },
+    {
+      "circuit": "qft",
+      "n": 22,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.07853590699994584
+    },
+    {
+      "circuit": "qft",
+      "n": 22,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.06251797799995984
+    },
+    {
+      "circuit": "qft",
+      "n": 22,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.05854843700001311
+    },
+    {
+      "circuit": "qft",
+      "n": 24,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.13866801300002862
+    },
+    {
+      "circuit": "qft",
+      "n": 24,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.2636266980000528
+    },
+    {
+      "circuit": "qft",
+      "n": 24,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 1.821190142999967
+    },
+    {
+      "circuit": "qft",
+      "n": 24,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 2.1542483339999308
+    },
+    {
+      "circuit": "qft",
+      "n": 24,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 1.973032734999947
+    },
+    {
+      "circuit": "qft",
+      "n": 24,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 2.55070341499993
+    },
+    {
+      "circuit": "qft",
+      "n": 24,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.3693635390000054
+    },
+    {
+      "circuit": "qft",
+      "n": 24,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.3186611369999355
+    },
+    {
+      "circuit": "qft",
+      "n": 24,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.23979631399993195
+    },
+    {
+      "circuit": "qft",
+      "n": 24,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.22902320900004725
+    },
+    {
+      "circuit": "qft",
+      "n": 26,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.6145909880000318
+    },
+    {
+      "circuit": "qft",
+      "n": 26,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 1.1717964619999748
+    },
+    {
+      "circuit": "qft",
+      "n": 26,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 6.388304908000009
+    },
+    {
+      "circuit": "qft",
+      "n": 26,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 5.133690600999898
+    },
+    {
+      "circuit": "qft",
+      "n": 26,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 7.008100397000021
+    },
+    {
+      "circuit": "qft",
+      "n": 26,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 6.936057020000021
+    },
+    {
+      "circuit": "qft",
+      "n": 26,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 1.650237254999979
+    },
+    {
+      "circuit": "qft",
+      "n": 26,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 1.404465496000057
+    },
+    {
+      "circuit": "qft",
+      "n": 26,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 1.0365397199999506
+    },
+    {
+      "circuit": "qft",
+      "n": 26,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.9922972660000369
+    },
+    {
+      "circuit": "qft",
+      "n": 27,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 1.2903532759999052
+    },
+    {
+      "circuit": "qft",
+      "n": 27,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 2.466638755999952
+    },
+    {
+      "circuit": "qft",
+      "n": 27,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 11.498226605000013
+    },
+    {
+      "circuit": "qft",
+      "n": 27,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 8.038424405999876
+    },
+    {
+      "circuit": "qft",
+      "n": 27,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 12.467741423999996
+    },
+    {
+      "circuit": "qft",
+      "n": 27,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 13.334713856999997
+    },
+    {
+      "circuit": "qft",
+      "n": 27,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 3.424822196999912
+    },
+    {
+      "circuit": "qft",
+      "n": 27,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 2.964821352999934
+    },
+    {
+      "circuit": "qft",
+      "n": 27,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 2.162542442000131
+    },
+    {
+      "circuit": "qft",
+      "n": 27,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 2.090116959999932
+    },
+    {
+      "circuit": "qft",
+      "n": 28,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 2.7174202260000584
+    },
+    {
+      "circuit": "qft",
+      "n": 28,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 5.208361735999915
+    },
+    {
+      "circuit": "qft",
+      "n": 28,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 21.241173266000033
+    },
+    {
+      "circuit": "qft",
+      "n": 28,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 15.925748430999874
+    },
+    {
+      "circuit": "qft",
+      "n": 28,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 25.958812484999953
+    },
+    {
+      "circuit": "qft",
+      "n": 28,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 27.29366056699996
+    },
+    {
+      "circuit": "qft",
+      "n": 28,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 7.189693140000145
+    },
+    {
+      "circuit": "qft",
+      "n": 28,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 6.2220039850001285
+    },
+    {
+      "circuit": "qft",
+      "n": 28,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 4.546056464000003
+    },
+    {
+      "circuit": "qft",
+      "n": 28,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 4.451099470000145
+    },
+    {
+      "circuit": "qft",
+      "n": 29,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 5.700689419000128
+    },
+    {
+      "circuit": "qft",
+      "n": 29,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": null,
+      "error": "29 qubits need 16.0 GiB, 11.0 GiB free"
+    },
+    {
+      "circuit": "qft",
+      "n": 29,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 31.851741693000122
+    },
+    {
+      "circuit": "qft",
+      "n": 29,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 14.94052902999988
+    },
+    {
+      "circuit": "qft",
+      "n": 29,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 13.22523265599989
+    },
+    {
+      "circuit": "qft",
+      "n": 29,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 9.481874543999993
+    },
+    {
+      "circuit": "qft",
+      "n": 29,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 9.343106512999839
+    },
+    {
+      "circuit": "random",
+      "n": 16,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.013899853999873812
+    },
+    {
+      "circuit": "random",
+      "n": 16,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.011127600999998322
+    },
+    {
+      "circuit": "random",
+      "n": 16,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.27402976100006526
+    },
+    {
+      "circuit": "random",
+      "n": 16,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.006597822000003362
+    },
+    {
+      "circuit": "random",
+      "n": 16,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.006927293999979156
+    },
+    {
+      "circuit": "random",
+      "n": 16,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.0072409970000535395
+    },
+    {
+      "circuit": "random",
+      "n": 16,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.01407721199984735
+    },
+    {
+      "circuit": "random",
+      "n": 16,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.012839037000048847
+    },
+    {
+      "circuit": "random",
+      "n": 16,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.01324077499998566
+    },
+    {
+      "circuit": "random",
+      "n": 16,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.012311181000086435
+    },
+    {
+      "circuit": "random",
+      "n": 20,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.031774705999850994
+    },
+    {
+      "circuit": "random",
+      "n": 20,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.03773564800007989
+    },
+    {
+      "circuit": "random",
+      "n": 20,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.13558747199999743
+    },
+    {
+      "circuit": "random",
+      "n": 20,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.11622271200008072
+    },
+    {
+      "circuit": "random",
+      "n": 20,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.13808383500008858
+    },
+    {
+      "circuit": "random",
+      "n": 20,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.259878155000024
+    },
+    {
+      "circuit": "random",
+      "n": 20,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.034048419999862745
+    },
+    {
+      "circuit": "random",
+      "n": 20,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.02770063899993147
+    },
+    {
+      "circuit": "random",
+      "n": 20,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.024666514000045936
+    },
+    {
+      "circuit": "random",
+      "n": 20,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.025491911000017353
+    },
+    {
+      "circuit": "random",
+      "n": 22,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.08230763799997476
+    },
+    {
+      "circuit": "random",
+      "n": 22,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.156455896000125
+    },
+    {
+      "circuit": "random",
+      "n": 22,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.36450337599990235
+    },
+    {
+      "circuit": "random",
+      "n": 22,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.43593511199992463
+    },
+    {
+      "circuit": "random",
+      "n": 22,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.40616010800022195
+    },
+    {
+      "circuit": "random",
+      "n": 22,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.8513220120000824
+    },
+    {
+      "circuit": "random",
+      "n": 22,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.1062445369998386
+    },
+    {
+      "circuit": "random",
+      "n": 22,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.1023815010000817
+    },
+    {
+      "circuit": "random",
+      "n": 22,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.08395566599983795
+    },
+    {
+      "circuit": "random",
+      "n": 22,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.09168130900002325
+    },
+    {
+      "circuit": "random",
+      "n": 24,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 0.3388862130000234
+    },
+    {
+      "circuit": "random",
+      "n": 24,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 0.6537536990001627
+    },
+    {
+      "circuit": "random",
+      "n": 24,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 1.07054478200007
+    },
+    {
+      "circuit": "random",
+      "n": 24,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 1.6672889649998979
+    },
+    {
+      "circuit": "random",
+      "n": 24,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 1.2772199660000751
+    },
+    {
+      "circuit": "random",
+      "n": 24,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 2.56745116600041
+    },
+    {
+      "circuit": "random",
+      "n": 24,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 0.36975919899987275
+    },
+    {
+      "circuit": "random",
+      "n": 24,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 0.4152079670002422
+    },
+    {
+      "circuit": "random",
+      "n": 24,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 0.29481286499958514
+    },
+    {
+      "circuit": "random",
+      "n": 24,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 0.3672240939999938
+    },
+    {
+      "circuit": "random",
+      "n": 26,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 1.5180059849999452
+    },
+    {
+      "circuit": "random",
+      "n": 26,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 2.945448517999921
+    },
+    {
+      "circuit": "random",
+      "n": 26,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 3.819679853999787
+    },
+    {
+      "circuit": "random",
+      "n": 26,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 5.631074801000068
+    },
+    {
+      "circuit": "random",
+      "n": 26,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 4.494878464000067
+    },
+    {
+      "circuit": "random",
+      "n": 26,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 9.370324051000352
+    },
+    {
+      "circuit": "random",
+      "n": 26,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 1.6743339110003035
+    },
+    {
+      "circuit": "random",
+      "n": 26,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 1.7553273959997568
+    },
+    {
+      "circuit": "random",
+      "n": 26,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 1.3174119450000035
+    },
+    {
+      "circuit": "random",
+      "n": 26,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 1.5629947229999743
+    },
+    {
+      "circuit": "random",
+      "n": 27,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 3.178942442999869
+    },
+    {
+      "circuit": "random",
+      "n": 27,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 6.190447936000055
+    },
+    {
+      "circuit": "random",
+      "n": 27,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 8.331017086999964
+    },
+    {
+      "circuit": "random",
+      "n": 27,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 11.063861152999834
+    },
+    {
+      "circuit": "random",
+      "n": 27,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 9.104391570999724
+    },
+    {
+      "circuit": "random",
+      "n": 27,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 18.95246484299969
+    },
+    {
+      "circuit": "random",
+      "n": 27,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 3.782500413999969
+    },
+    {
+      "circuit": "random",
+      "n": 27,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 3.6397908280000593
+    },
+    {
+      "circuit": "random",
+      "n": 27,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 2.8836284310000337
+    },
+    {
+      "circuit": "random",
+      "n": 27,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 3.2867143929997837
+    },
+    {
+      "circuit": "random",
+      "n": 28,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 6.619583670000338
+    },
+    {
+      "circuit": "random",
+      "n": 28,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": 12.793859971000074
+    },
+    {
+      "circuit": "random",
+      "n": 28,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 16.39484417099993
+    },
+    {
+      "circuit": "random",
+      "n": 28,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 21.87876485200013
+    },
+    {
+      "circuit": "random",
+      "n": 28,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 18.110278467999706
+    },
+    {
+      "circuit": "random",
+      "n": 28,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 37.68685615300001
+    },
+    {
+      "circuit": "random",
+      "n": 28,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 7.03287787499994
+    },
+    {
+      "circuit": "random",
+      "n": 28,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 7.4895042650000505
+    },
+    {
+      "circuit": "random",
+      "n": 28,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 5.75032118199988
+    },
+    {
+      "circuit": "random",
+      "n": 28,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 6.837572264999835
+    },
+    {
+      "circuit": "random",
+      "n": 29,
+      "backend": "ours",
+      "precision": "single",
+      "fusion": null,
+      "seconds": 13.897864796000249
+    },
+    {
+      "circuit": "random",
+      "n": 29,
+      "backend": "ours",
+      "precision": "double",
+      "fusion": null,
+      "seconds": null,
+      "error": "29 qubits need 16.0 GiB, 11.0 GiB free"
+    },
+    {
+      "circuit": "random",
+      "n": 29,
+      "backend": "aer_cpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 31.620218111999748
+    },
+    {
+      "circuit": "random",
+      "n": 29,
+      "backend": "aer_cpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 38.32903217900002
+    },
+    {
+      "circuit": "random",
+      "n": 29,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": true,
+      "seconds": 15.910754356000325
+    },
+    {
+      "circuit": "random",
+      "n": 29,
+      "backend": "aer_gpu",
+      "precision": "single",
+      "fusion": false,
+      "seconds": 15.262411249000252
+    },
+    {
+      "circuit": "random",
+      "n": 29,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": true,
+      "seconds": 12.171810058999654
+    },
+    {
+      "circuit": "random",
+      "n": 29,
+      "backend": "aer_gpu",
+      "precision": "double",
+      "fusion": false,
+      "seconds": 14.179393513999912
+    }
+  ]
+}
